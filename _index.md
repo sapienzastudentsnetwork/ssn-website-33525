@@ -1,6 +1,6 @@
 ---
 title: Home
-aliases: ["/31299"]
+aliases: ["31299"]
 bookToc: False
 ---
 
